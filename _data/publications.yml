@@ -21,6 +21,16 @@
 #    게재 정보는 최종 버전과 대조해 확인해 주세요.
 # =====================================================================
 
+# ----------------------------- 2027 -----------------------------
+- title: "K-Radar+: 4D Radar Raw ADC Dataset and Array-Informed Network for Autonomous Driving"
+  authors: "Dong-Hee Paek, Seung-Hyun Song, Woong-Chan Byun, Seung-Hyun Kong"
+  venue: "AAAI Conference on Artificial Intelligence (AAAI)"
+  short: "AAAI 2027"
+  year: 2027
+  type: conference
+  badge: Top-tier
+  tags: [data, radar]
+
 # ----------------------------- 2026 -----------------------------
 - title: "RadarGSOcc: Doppler-Aware 3D Semantic Occupancy Prediction Using 4D Radar Tensor with Geometric-Semantic Feature Extraction"
   authors: "Christofel Rio Goenawan, Dong-Hee Paek, Seung-Hyun Kong"
@@ -82,6 +92,25 @@
   tags: [radar]
   links: { doi: "https://doi.org/10.1109/JSEN.2026.3652543", arxiv: "https://arxiv.org/abs/2502.06114" }
 
+- title: "SpikingFusion: 4D Radar, LiDAR, and Camera Fusion via Spiking Neural Network"
+  authors: "Dong-Hee Paek, Seung-Hyun Song, Seung-Hyun Kong"
+  venue: "Neurocomputing, article 135845"
+  short: "Neurocomputing 2026"
+  year: 2026
+  type: journal
+  badge: SCIE
+  tags: [embedded, fusion]
+  links: { doi: "https://doi.org/10.1016/j.neucom.2026.135845" }
+
+- title: "LPI Radar Waveform Recognition via SNR Prediction and Recursive SNR Enhancement"
+  authors: "Dong-Hee Paek, Hee-Yang Jung, Seung-Hyun Kong"
+  venue: "IEEE Signal Processing Letters"
+  short: "IEEE SPL 2026"
+  year: 2026
+  type: journal
+  badge: SCIE
+  tags: [data]
+
 - title: "LiDAR-to-4D Radar Synthesis for Building Large-Scale Tensor Datasets"
   authors: "Woo-Jin Jung, Dong-Hee Paek, Seung-Hyun Kong"
   venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) — Findings Track"
@@ -118,14 +147,13 @@
   type: conference
   links: { doi: "https://doi.org/10.1109/IV66570.2026.11623965" }
 
-- title: "SpikingFusion: 4D Radar, LiDAR, and Camera Fusion via Spiking Neural Network"
-  authors: "Dong-Hee Paek, Seung-Hyun Song, Seung-Hyun Kong"
-  venue: "SSRN preprint"
-  short: "Preprint 2026"
+- title: "Dashcam-Based Ego-Vehicle Speed Estimation via Lane-Aware Spatiotemporal Learning"
+  authors: "Woong-Chan Byun, Seung-Hyun Song, Chan-Bin Lim, Dong-Hee Paek, Seung-Hyun Kong"
+  venue: "International Conference on Artificial Intelligence in Information and Communication (ICAIIC), pp. 1382–1386"
+  short: "ICAIIC 2026"
   year: 2026
-  type: preprint
-  tags: [embedded, fusion]
-  links: { doi: "https://doi.org/10.2139/ssrn.7597565" }
+  type: conference
+  links: { doi: "https://doi.org/10.1109/ICAIIC68212.2026.11454274" }
 
 - title: "정확도와 실시간성을 고려한 자율주행 인지 시스템용 4D 레이더 전처리 기법"
   authors: "정우진, 백동희, 공승현"
@@ -155,6 +183,14 @@
   short: "JPNT 2026"
   year: 2026
   type: journal
+  scope: domestic
+
+- title: "안테나 어레이 정보 기반 빔포밍을 수행하는 심층신경망을 이용한 레이다 객체 검출 방법 및 장치"
+  authors: "공승현, 백동희, 변웅찬, 송승현"
+  venue: "대한민국 특허 출원 10-2026-0170641 (2026.09)"
+  short: "KR 특허출원 2026"
+  year: 2026
+  type: patent
   scope: domestic
 
 # ----------------------------- 2025 -----------------------------
