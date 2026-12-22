@@ -78,7 +78,27 @@ groups:
 
   - id: undergrad
     title: { ko: "학부연구생", en: "Undergraduate Researchers" }
-    members: []
+    members:
+      - name: { ko: "윤선준", en: "Sun-Jun Yun" }
+        program: { ko: "학부연구생", en: "Undergraduate Researcher" }
+        photo: "/assets/img/members/sun-jun-yun.jpg"
+        email: "dodoroly@korea.ac.kr"
+        interests: { ko: "World Action Model · Computer Vision · Deep Learning", en: "World Action Model · Computer Vision · Deep Learning" }
+      - name: { ko: "김주희", en: "Joo-Hee Kim" }
+        program: { ko: "학부연구생", en: "Undergraduate Researcher" }
+        photo: "/assets/img/members/joo-hee-kim.jpg"
+        email: "joohee1007@korea.ac.kr"
+        interests: { ko: "4D Radar · Sensor Fusion · Deep Learning", en: "4D Radar · Sensor Fusion · Deep Learning" }
+      - name: { ko: "강준석", en: "Joon-Seok Kang" }
+        program: { ko: "학부연구생", en: "Undergraduate Researcher" }
+        photo: "/assets/img/members/joon-seok-kang.jpg"
+        email: "jameswnstjr@korea.ac.kr"
+        interests: { ko: "Autonomous Driving · Sensor Fusion · Deep Learning", en: "Autonomous Driving · Sensor Fusion · Deep Learning" }
+      - name: { ko: "유신영", en: "Shin-Young Yoo" }
+        program: { ko: "학부연구생", en: "Undergraduate Researcher" }
+        photo: "/assets/img/members/shin-young-yoo.jpg"
+        email: "youngysh@korea.ac.kr"
+        interests: { ko: "Sensor Fusion · Embedded AI · Mobile Robot", en: "Sensor Fusion · Embedded AI · Mobile Robot" }
 
 # ---------------------------------------------------------------------
 #  졸업생

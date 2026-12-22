@@ -170,7 +170,7 @@
   }
 
   /* ---------- 5b. radar BEV animation ----------
-     자차(아래 중앙) 기준 4D 레이더 BEV. 빔이 ±60°를 왕복하며 표적을 비추면
+     자차(아래 중앙) 기준 4D 레이더 BEV. 빔이 왼쪽(-60°)에서 오른쪽(+60°)으로만 반복해 훑으며 표적을 비추면
      도플러 색(접근=빨강, 이탈=파랑)의 반사점과 3D 박스가 나타났다가 서서히 사라집니다. */
   var canvas = document.getElementById("radar-canvas");
   if (!canvas || !canvas.getContext) return;
@@ -240,19 +240,19 @@
     ctx.setLineDash([]);
   }
 
-  function drawSweep(ang, dir) {
-    var trail = .55;
-    var a0 = -Math.PI / 2 + ang, a1 = a0 - dir * trail;
-    var steps = 14;
+  // 빔은 왼쪽에서 오른쪽으로만 움직이고, 잔상은 부채꼴(±60°) 안에서만 그립니다.
+  function drawSweep(ang) {
+    var trail = .55, steps = 14, up = -Math.PI / 2;
     for (var s = 0; s < steps; s++) {
-      var f0 = s / steps, f1 = (s + 1) / steps;
-      ctx.fillStyle = "rgba(" + TEAL + "," + (0.10 * (1 - f0)) + ")";
+      var hi = Math.min(FOV, ang - trail * s / steps), lo = Math.max(-FOV, ang - trail * (s + 1) / steps);
+      if (hi <= lo) continue;
+      ctx.fillStyle = "rgba(" + TEAL + "," + (0.10 * (1 - s / steps)) + ")";
       ctx.beginPath(); ctx.moveTo(ox, oy);
-      var b0 = a0 - dir * trail * f0, b1 = a0 - dir * trail * f1;
-      ctx.arc(ox, oy, MAX_R * scale, Math.min(b0, b1), Math.max(b0, b1));
+      ctx.arc(ox, oy, MAX_R * scale, up + lo, up + hi);
       ctx.closePath(); ctx.fill();
     }
-    var e = [ox + Math.cos(a0) * MAX_R * scale, oy + Math.sin(a0) * MAX_R * scale];
+    if (ang > FOV) return; // 오른쪽 끝을 지난 빔은 잔상만 남김
+    var e = toScreen(Math.sin(ang) * MAX_R, Math.cos(ang) * MAX_R);
     ctx.strokeStyle = "rgba(" + TEAL + ",.85)"; ctx.lineWidth = 1.5;
     ctx.beginPath(); ctx.moveTo(ox, oy); ctx.lineTo(e[0], e[1]); ctx.stroke();
   }
@@ -324,20 +324,24 @@
     });
   }
 
-  var ang = -FOV, dir = 1, last = 0, running = true, rafId = 0;
+  var ang = -FOV, last = 0, running = true, rafId = 0;
   var SWEEP_SPEED = 1.15; // rad/s
   function frame(t) {
     if (!last) last = t;
     var dt = Math.min(.05, (t - last) / 1000); last = t;
     var prev = ang;
-    ang += dir * SWEEP_SPEED * dt;
-    if (ang > FOV) { ang = FOV; dir = -1; }
-    if (ang < -FOV) { ang = -FOV; dir = 1; resetClutterPartial(); }
+    ang += SWEEP_SPEED * dt;
     step(dt);
+    if (ang > FOV) { // 오른쪽 끝에 닿으면 왼쪽 끝에서 다시 시작
+      scanHits(t, prev, FOV);
+      ang -= 2 * FOV; prev = -FOV;
+      resetClutterPartial();
+    }
     scanHits(t, prev, ang);
     ctx.clearRect(0, 0, W, H);
     drawGrid();
-    drawSweep(ang, dir);
+    drawSweep(ang + 2 * FOV); // 직전 스캔의 잔상
+    drawSweep(ang);
     drawTargets(t);
     drawEgo();
     if (running) rafId = requestAnimationFrame(frame);
@@ -349,7 +353,7 @@
     var t = 1000;
     scanHits(t, -FOV, FOV);
     ctx.clearRect(0, 0, W, H);
-    drawGrid(); drawSweep(FOV * .35, 1); drawTargets(t); drawEgo();
+    drawGrid(); drawSweep(FOV * .35); drawTargets(t); drawEgo();
   }
 
   resize();
