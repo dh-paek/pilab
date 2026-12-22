@@ -67,6 +67,7 @@ hero:
     <!-- ===== Students ===== -->
     <div class="member-groups">
       {%- for g in site.data.members.groups %}
+      {%- if g.members.size > 0 %}
       <h3 class="group-title">{% include t.html v=g.title %}{% if site.data.members.show_counts %} <small>{{ g.members.size }}</small>{% endif %}</h3>
       <div class="member-grid">
         {%- for m in g.members %}
@@ -85,15 +86,8 @@ hero:
           </div>
         </article>
         {%- endfor %}
-        <a class="member member--open" href="{{ '/join/' | relative_url }}">
-          <span class="avatar avatar--open">{% include icon.html name="users" size=28 %}</span>
-          <div class="member-info">
-            <h4><span lang="ko">{{ g.title.ko }} 모집 중</span><span lang="en">Now recruiting</span></h4>
-            <p class="member-program"><span lang="ko">PILab에서 함께 연구할 {{ g.title.ko }}을 찾고 있습니다.</span><span lang="en">We are looking for {{ g.title.en | downcase }}.</span></p>
-            <p class="link-arrow">{% include t.html ko="모집 안내" en="How to join" %} {% include icon.html name="arrow" size=14 %}</p>
-          </div>
-        </a>
       </div>
+      {%- endif %}
       {%- endfor %}
     </div>
 
@@ -107,5 +101,15 @@ hero:
       </ul>
     </div>
     {%- endif %}
+
+    <!-- ===== 모집 안내 (맨 아래) ===== -->
+    <a class="member member--open member--recruit" href="{{ '/join/' | relative_url }}">
+      <span class="avatar avatar--open">{% include icon.html name="users" size=28 %}</span>
+      <div class="member-info">
+        <h4>{% include t.html ko="대학원생 및 학부연구생 모집 중" en="Now recruiting graduate students and undergraduate researchers" %}</h4>
+        <p class="member-program">{% include t.html ko="PILab에서 함께 연구할 대학원생과 학부연구생을 찾고 있습니다." en="Join us at PILab. Applications are open all year round." %}</p>
+        <p class="link-arrow">{% include t.html ko="모집 안내" en="How to join" %} {% include icon.html name="arrow" size=14 %}</p>
+      </div>
+    </a>
   </div>
 </section>

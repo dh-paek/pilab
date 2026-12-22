@@ -464,6 +464,7 @@ html[data-lang="en"] .research-en { display: none; }
 .member-interest { font-size: .88rem; color: var(--ink-2); }
 .member-links { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .82rem; color: var(--muted); }
 .member--open { border-style: dashed; background: var(--soft); }
+.member--recruit { margin-top: 32px; }   /* 구성원 목록 아래, 페이지 맨 끝의 모집 안내 */
 .member--open:hover { border-color: var(--crimson); color: inherit; }
 .member--open .member-program { color: var(--muted); font-weight: 500; }
 .avatar--open { display: grid; place-items: center; color: var(--crimson); background: #fff; border: 1px dashed var(--line); aspect-ratio: 4 / 5; }
