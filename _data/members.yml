@@ -66,7 +66,11 @@ pi:
 groups:
   - id: grad
     title: { ko: "대학원생", en: "Graduate Students" }
-    members: []
+    members:
+      - name: { ko: "한유민", en: "Yumin Han" }
+        program: { ko: "석사과정", en: "M.S. Student" }
+        photo: "/assets/img/members/yumin-han.jpg"
+        interests: { ko: "4D Radar · Sensor Fusion · Synthetic Data Generation", en: "4D Radar · Sensor Fusion · Synthetic Data Generation" }
     # - name: { ko: "홍길동", en: "Gil-Dong Hong" }
     #   program: { ko: "석사과정", en: "M.S. Student" }
     #   since: "2027.03"
