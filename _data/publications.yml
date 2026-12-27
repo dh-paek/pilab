@@ -14,6 +14,7 @@
 #    badge      색 배지 (예: SCIE, KCI, Top-tier)
 #    award      수상 내역 (예: "Best Paper Award")
 #    highlight  true면 Home '주요 논문'에 노출 (파일 순서대로 최대 5편)
+#    id         (선택) 논문 고유 이름 — research.yml의 papers에서 이 이름으로 지정합니다
 #    tags       research.yml의 tag 값 (radar, fusion, occupancy, tracking, embedded, data)
 #    links      pdf / arxiv / doi / code / project / video  (있는 것만)
 #
@@ -23,6 +24,7 @@
 
 # ----------------------------- 2027 -----------------------------
 - title: "K-Radar+: 4D Radar Raw ADC Dataset and Array-Informed Network for Autonomous Driving"
+  id: kradar-plus
   authors: "Dong-Hee Paek, Seung-Hyun Song, Woong-Chan Byun, Seung-Hyun Kong"
   venue: "AAAI Conference on Artificial Intelligence (AAAI)"
   short: "AAAI 2027"
@@ -30,9 +32,11 @@
   type: conference
   badge: Top-tier
   tags: [data, radar]
+  links: { arxiv: "https://arxiv.org/abs/2612.25174" }
 
 # ----------------------------- 2026 -----------------------------
 - title: "RadarGSOcc: Doppler-Aware 3D Semantic Occupancy Prediction Using 4D Radar Tensor with Geometric-Semantic Feature Extraction"
+  id: radargsocc
   authors: "Christofel Rio Goenawan, Dong-Hee Paek, Seung-Hyun Kong"
   venue: "arXiv preprint"
   short: "arXiv 2026"
@@ -60,6 +64,7 @@
   links: { arxiv: "https://arxiv.org/abs/2609.02560" }
 
 - title: "Artificial Intelligence for Perception Using 4D Radar"
+  id: ai-4d-radar
   authors: "Dong-Hee Paek, Seung-Hyun Kong"
   venue: "IEEE Intelligent Transportation Systems Magazine"
   short: "IEEE ITS Mag. 2026"
@@ -93,6 +98,7 @@
   links: { doi: "https://doi.org/10.1109/JSEN.2026.3652543", arxiv: "https://arxiv.org/abs/2502.06114" }
 
 - title: "SpikingFusion: 4D Radar, LiDAR, and Camera Fusion via Spiking Neural Network"
+  id: spikingfusion
   authors: "Dong-Hee Paek, Seung-Hyun Song, Seung-Hyun Kong"
   venue: "Neurocomputing, article 135845"
   short: "Neurocomputing 2026"
@@ -195,6 +201,7 @@
 
 # ----------------------------- 2025 -----------------------------
 - title: "Availability-aware Sensor Fusion via Unified Canonical Space"
+  id: asf
   authors: "Dong-Hee Paek, Seung-Hyun Kong"
   venue: "Advances in Neural Information Processing Systems (NeurIPS)"
   short: "NeurIPS 2025"
@@ -215,6 +222,7 @@
   links: { doi: "https://doi.org/10.23919/ICCAS66577.2025.11301207" }
 
 - title: "Efficient On-Chip Implementation of 4D Radar-Based 3D Object Detection on Hailo-8L"
+  id: hailo8l
   authors: "Woong-Chan Byun, Dong-Hee Paek, Seung-Hyun Song, Seung-Hyun Kong"
   venue: "ITS Asia-Pacific Forum 2025, Suwon, Korea"
   short: "ITS AP Forum 2025"
@@ -252,6 +260,7 @@
   links: { arxiv: "https://arxiv.org/abs/2502.05550" }
 
 - title: "SpikingRTNH: Spiking Neural Network for 4D Radar Object Detection"
+  id: spikingrtnh
   authors: "Dong-Hee Paek, Seung-Hyun Kong"
   venue: "IEEE Intelligent Vehicles Symposium (IV)"
   short: "IEEE IV 2025"
@@ -264,6 +273,7 @@
     arxiv: "https://arxiv.org/abs/2502.00074"
 
 - title: "Bayesian Approximation-Based Trajectory Prediction and Tracking with 4D Radar"
+  id: bayesian-tracking
   authors: "Dong-In Kim, Dong-Hee Paek, Seung-Hyun Song, Seung-Hyun Kong"
   venue: "IEEE Intelligent Vehicles Symposium (IV)"
   short: "IEEE IV 2025"
@@ -275,6 +285,7 @@
     arxiv: "https://arxiv.org/abs/2502.01357"
 
 - title: "RTNH+: Enhanced 4D Radar Object Detection Network Using Two-Level Preprocessing and Vertical Encoding"
+  id: rtnh-plus
   authors: "Seung-Hyun Kong, Dong-Hee Paek, Sangyeong Lee"
   venue: "IEEE Transactions on Intelligent Vehicles"
   short: "IEEE T-IV 2025"
@@ -304,6 +315,7 @@
   scope: domestic
 
 - title: "센서 융합 시스템 및 방법"
+  id: patent-sensor-fusion
   authors: "백동희, 공승현, 정우진"
   venue: "대한민국 특허 출원 10-2025-0068977 (2025.05)"
   short: "KR 특허출원 2025"
@@ -421,6 +433,7 @@
 
 # ----------------------------- 2022 -----------------------------
 - title: "K-Radar: 4D Radar Object Detection for Autonomous Driving in Various Weather Conditions"
+  id: kradar
   authors: "Dong-Hee Paek, Seung-Hyun Kong, Kevin Tirta Wijaya"
   venue: "Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track"
   short: "NeurIPS 2022"

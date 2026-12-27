@@ -1,6 +1,7 @@
 # =====================================================================
 #  연구 분야 — Home(요약)과 Research(상세) 페이지에 함께 쓰입니다.
-#  tag: publications.yml의 tags와 연결되어 '주요 논문'이 자동으로 표시됩니다.
+#  papers: '주요 논문'에 보일 논문 목록 — publications.yml의 id를 보일 순서대로 적습니다.
+#  tag: papers가 비어 있으면 publications.yml의 tags와 연결되어 최신 3편이 자동으로 표시됩니다.
 #  icon: radar | fusion | cube | track | chip | wave  (_includes/icon.html 참고)
 #  순서 = Research 페이지의 01~06 파이프라인 순서 (신호·데이터 → … → 임베디드 탑재)
 #  figure: Research 페이지 각 분야 제목 바로 아래에 보일 대표 그림 (GIF·PNG·JPG, 또는 MP4·WebM 영상)
@@ -14,6 +15,7 @@
 
 - id: data
   tag: data
+  papers: [kradar, kradar-plus, ai-4d-radar]
   icon: wave
   short: { ko: "신호·데이터", en: "Signal & Data" }   # Research 페이지 파이프라인 라벨
   title:
@@ -31,6 +33,7 @@
 
 - id: radar
   tag: radar
+  papers: [kradar, kradar-plus, rtnh-plus]
   icon: radar
   short: { ko: "레이더 인지", en: "Radar Perception" }   # Research 페이지 파이프라인 라벨
   title:
@@ -48,6 +51,7 @@
 
 - id: fusion
   tag: fusion
+  papers: [asf, spikingfusion, patent-sensor-fusion]
   icon: fusion
   short: { ko: "센서 융합", en: "Sensor Fusion" }   # Research 페이지 파이프라인 라벨
   title:
@@ -70,6 +74,7 @@
 
 - id: occupancy
   tag: occupancy
+  papers: [ai-4d-radar, radargsocc]
   icon: cube
   short: { ko: "장면 이해", en: "Scene Understanding" }   # Research 페이지 파이프라인 라벨
   title:
@@ -92,6 +97,7 @@
 
 - id: tracking
   tag: tracking
+  papers: [ai-4d-radar, bayesian-tracking]
   icon: track
   short: { ko: "추적·예측", en: "Tracking & Prediction" }   # Research 페이지 파이프라인 라벨
   title:
@@ -109,6 +115,7 @@
 
 - id: embedded
   tag: embedded
+  papers: [spikingfusion, spikingrtnh, hailo8l]
   icon: chip
   short: { ko: "임베디드 탑재", en: "Embedded Deployment" }   # Research 페이지 파이프라인 라벨
   title:

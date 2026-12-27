@@ -62,13 +62,20 @@ hero:
           {%- for k in a.keywords %}<li>{{ k }}</li>{% endfor %}
         </ul>
         {%- assign _rep = "" | split: "" -%}
-        {%- for p in site.data.publications -%}
-          {%- if p.tags contains a.tag and p.type != "preprint" -%}{%- assign _rep = _rep | push: p -%}{%- endif -%}
-        {%- endfor -%}
+        {%- if a.papers -%}
+          {%- for id in a.papers -%}
+            {%- assign _hit = site.data.publications | where: "id", id | first -%}
+            {%- if _hit -%}{%- assign _rep = _rep | push: _hit -%}{%- endif -%}
+          {%- endfor -%}
+        {%- else -%}
+          {%- for p in site.data.publications -%}
+            {%- if p.tags contains a.tag and p.type != "preprint" and _rep.size < 3 -%}{%- assign _rep = _rep | push: p -%}{%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
         {%- if _rep.size > 0 %}
         <div class="research-papers">
           <p class="mini-label">{% include t.html ko="주요 논문" en="Selected papers" %}</p>
-          {%- for p in _rep limit: 3 %}
+          {%- for p in _rep %}
           {% include pub-item.html p=p compact=true %}
           {%- endfor %}
         </div>
