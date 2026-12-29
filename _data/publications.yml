@@ -31,6 +31,7 @@
   year: 2027
   type: conference
   badge: Top-tier
+  highlight: true
   tags: [data, radar]
   links: { arxiv: "https://arxiv.org/abs/2612.25174" }
 
@@ -266,7 +267,6 @@
   short: "IEEE IV 2025"
   year: 2025
   type: conference
-  highlight: true
   tags: [embedded, radar]
   links:
     doi: "https://doi.org/10.1109/IV64158.2025.11097403"

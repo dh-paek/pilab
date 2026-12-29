@@ -79,14 +79,9 @@ slug: home
       <a class="btn btn-outline" href="{{ '/news/' | relative_url }}">{% include t.html ko="소식 더 보기" en="More news" %} {% include icon.html name="arrow" size=16 %}</a>
     </div>
     <div class="news-home">
-      {%- for post in site.posts limit: 1 %}
-      {% include news-card.html post=post feature=true %}
+      {%- for post in site.posts limit: 4 %}
+      {% include news-card.html post=post %}
       {%- endfor %}
-      <div class="news-home-side">
-        {%- for post in site.posts offset: 1 limit: 2 %}
-        {% include news-card.html post=post row=true %}
-        {%- endfor %}
-      </div>
     </div>
   </div>
 </section>
