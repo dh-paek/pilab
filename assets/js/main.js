@@ -285,7 +285,7 @@
       var c = toScreen(tg.x, tg.y), bw = tg.wid * scale, bl = tg.len * scale;
       ctx.strokeStyle = "rgba(" + TEAL + "," + (alpha * .9) + ")"; ctx.lineWidth = 1.2;
       ctx.strokeRect(c[0] - bw / 2, c[1] - bl / 2, bw, bl);
-      if (alpha > .25 && W > 520) {
+      if (alpha > .25 && W > 280) { // 휴대폰 폭에서도 이름·속도 글자 표시
         ctx.fillStyle = "rgba(" + TEAL + "," + alpha + ")";
         ctx.font = "600 10px ui-monospace, Menlo, monospace";
         ctx.fillText(tg.kind + " " + tg.conf.toFixed(2), c[0] + bw / 2 + 4, c[1] - bl / 2 + 8);
