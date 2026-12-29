@@ -192,6 +192,14 @@
   type: journal
   scope: domestic
 
+- title: "Method for filtering point cloud of four-dimensional radar and data processing device"
+  authors: "공승현, 백동희, 한승태"
+  venue: "US Patent 12,742,870 (2026.09)"
+  short: "US Patent 2026"
+  year: 2026
+  type: patent
+  scope: intl
+
 - title: "안테나 어레이 정보 기반 빔포밍을 수행하는 심층신경망을 이용한 레이다 객체 검출 방법 및 장치"
   authors: "공승현, 백동희, 변웅찬, 송승현"
   venue: "대한민국 특허 출원 10-2026-0170641 (2026.09)"
@@ -414,14 +422,6 @@
   links:
     doi: "https://doi.org/10.1109/IV55152.2023.10186820"
     arxiv: "https://arxiv.org/abs/2303.06342"
-
-- title: "METHOD FOR FILTERING POINT CLOUD OF FOUR-DIMENSIONAL RADAR AND DATA PROCESSING DEVICE"
-  authors: "공승현, 백동희, 한승태"
-  venue: "US Patent Application 18/574,547 (2023.12)"
-  short: "US Patent Appl. 2023"
-  year: 2023
-  type: patent
-  scope: intl
 
 - title: "4D 레이다의 효과적인 전처리 방법 및 시스템"
   authors: "공승현, 백동희"
