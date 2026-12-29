@@ -185,19 +185,18 @@
   var lanes = [-7.2, -3.6, 0, 3.6, 7.2];
   var targets = [];
   function makeTarget(i) {
-    var ped = i >= 7;
-    var lane = ped ? (Math.random() < .5 ? -11 : 11) + rnd(-1, 1) : lanes[i % lanes.length] + rnd(-.4, .4);
-    var oncoming = !ped && lane < -1;
+    var lane = lanes[i % lanes.length] + rnd(-.4, .4);
+    var oncoming = lane < -1;
     return {
-      kind: ped ? "PED" : (Math.random() < .2 ? "TRUCK" : "CAR"),
+      kind: Math.random() < .2 ? "TRUCK" : "CAR",
       x: lane, y: rnd(10, 76),
-      vy: ped ? rnd(-.6, .6) : oncoming ? rnd(-16, -10) : rnd(-3.5, 3.5), // 자차 기준 상대속도 (m/s)
-      vx: ped ? rnd(-.5, .5) : 0,
-      len: ped ? .7 : 4.6, wid: ped ? .7 : 1.9,
+      vy: oncoming ? rnd(-16, -10) : rnd(-3.5, 3.5), // 자차 기준 상대속도 (m/s)
+      vx: 0,
+      len: 4.6, wid: 1.9,
       hit: -1e9, pts: [], conf: rnd(.82, .98)
     };
   }
-  for (var i = 0; i < 9; i++) targets.push(makeTarget(i));
+  for (var i = 0; i < 7; i++) targets.push(makeTarget(i));
   targets.forEach(function (t) { if (t.kind === "TRUCK") { t.len = 8.5; t.wid = 2.4; } });
 
   var clutter = [];
@@ -263,7 +262,7 @@
       var az = Math.atan2(tg.x, tg.y);
       if (az >= lo && az <= hi && tg.y > 2 && Math.hypot(tg.x, tg.y) < MAX_R) {
         tg.hit = t; tg.pts = [];
-        var n = tg.kind === "PED" ? 3 + (Math.random() * 3 | 0) : 9 + (Math.random() * 9 | 0);
+        var n = 9 + (Math.random() * 9 | 0);
         for (var k = 0; k < n; k++) tg.pts.push([gauss() * tg.wid * .55, gauss() * tg.len * .5]);
       }
     });
