@@ -8,6 +8,7 @@
   /* color */
   --navy: #0d1830;          /* hero, page header, dark bands */
   --navy-2: #16264a;
+  --blue: #1d4f99;          /* navy 계열 파란 톤 — Projects 공동 연구 안내 */
   --navy-line: rgba(255, 255, 255, .14);
   --crimson: #a51c36;       /* Korea University crimson — primary accent */
   --crimson-dark: #861328;
@@ -488,7 +489,9 @@ html[data-lang="en"] .research-en { display: none; }
 .project-year li { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 4px 16px; font-size: .92rem; }
 .project-year li .muted { grid-column: 2; font-size: .84rem; }
 .project-cta { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px 32px; margin-bottom: 56px; padding: 24px 28px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--soft); }
-.project-cta-mark { flex: none; margin-right: -18px; color: var(--crimson); }
+.project-cta-mark { flex: none; margin-right: -18px; color: var(--blue); }
+.project-cta .btn-outline { border-color: var(--blue); color: var(--blue); }
+.project-cta .btn-outline:hover { background: var(--blue); color: #fff; }
 .project-cta p { flex: 1 1 260px; line-height: 1.7; color: var(--ink-2); }
 .project-list { margin-top: 24px; border-top: 1px solid var(--line); }
 .project-item { display: grid; gap: 10px; padding: 24px 0; border-bottom: 1px solid var(--line); }
