@@ -14,7 +14,7 @@ hero:
 <section class="section section--tight">
   <div class="container">
     <div class="project-cta">
-      <img class="project-cta-mark" src="{{ '/assets/img/logo-mark.svg' | relative_url }}" alt="" width="40" height="40">
+      {% include icon.html name="handshake" size=26 class="project-cta-mark" %}
       <p>{% include t.html ko="PILab은 2026년 9월 개소한 신설 연구실로, 산학·공동연구 제안은 언제든 환영합니다." en="PILab is a new lab that opened in September 2026. Industry and academic collaboration proposals are always welcome." %}</p>
       <a class="btn btn-outline" href="mailto:{{ site.lab.email }}?subject=%5BPILab%5D%20Collaboration">{% include t.html ko="공동 연구 문의" en="Contact for collaboration" %} {% include icon.html name="arrow" size=16 %}</a>
     </div>
