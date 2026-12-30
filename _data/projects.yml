@@ -1,20 +1,59 @@
 # =====================================================================
 #  연구 과제 — Projects 페이지
-#  ongoing: 진행 중 과제 (카드) / completed: 완료 과제 (연도별 목록)
-#  비어 있으면 안내 문구가 자동으로 표시됩니다.
+#  ongoing: 진행 중 / completed: 종료
+#  각 항목은 "책임 | 기간 | 지원" 형태로 표시됩니다.
+#  적힌 순서대로 표시되므로 최근 과제를 위에, 오래된 과제를 아래에 둡니다.
+#  과제가 끝나면 항목을 ongoing에서 completed로 옮기면 됩니다.
 # =====================================================================
 
-ongoing: []
-# - title:
-#     ko: "4D 레이더 기반 전천후 자율주행 인지 기술 개발"
-#     en: "All-weather autonomous driving perception with 4D radar"
-#   period: "2027.03 – 2029.12"
-#   funder: { ko: "한국연구재단", en: "National Research Foundation of Korea (NRF)" }
-#   program: { ko: "우수신진연구", en: "Excellent Young Researcher Program" }
-#   role: { ko: "주관", en: "PI" }
+ongoing:
+- title:
+    ko: "4D 레이더 및 센서융합 기반 모빌리티 인지 연구센터"
+    en: "Research Center for Mobility Perception Based on 4D Radar and Sensor Fusion"
+  pi: { ko: "백동희", en: "Dong-Hee Paek" }
+  period: "2026.11 – 2027.02"
+  funder: { ko: "세종 앵커 프로그램", en: "Sejong Anchor Program" }
+- title:
+    ko: "디지털 신호 샘플 입력 기반 4D 레이다 AI 및 불확실성 모델링 기반 4D 레이다-카메라 센서 융합 AI 기술 개발"
+    en: "Development of 4D Radar AI Based on Digital Signal Sample Input and 4D Radar-Camera Sensor Fusion AI Based on Uncertainty Modeling"
+  pi: { ko: "백동희", en: "Dong-Hee Paek" }
+  period: "2026.09 – 2027.01"
+  funder: { ko: "고려대학교", en: "Korea University" }
 
-completed: []
-# - title: { ko: "...", en: "..." }
-#   period: "2027.03 – 2027.12"
-#   year: 2027
-#   funder: { ko: "...", en: "..." }
+completed:
+- title:
+    ko: "센서융합 기반 인지 소프트웨어 고도화 및 멀티모달 데이터 증강 시스템 개발"
+    en: "Advancement of Sensor Fusion-based Perception Software and Development of a Multimodal Data Augmentation System"
+  pi: { ko: "백동희", en: "Dong-Hee Paek" }
+  period: "2026.03 – 2026.05"
+  funder: { ko: "제타모빌리티", en: "Zeta Mobility" }
+- title:
+    ko: "센서융합 인공지능 개발"
+    en: "Development of Sensor Fusion Artificial Intelligence"
+  pi: { ko: "백동희", en: "Dong-Hee Paek" }
+  period: "2025.10 – 2025.12"
+  funder: { ko: "제타모빌리티", en: "Zeta Mobility" }
+- title:
+    ko: "레이더 단독 객체 인식 DNN 기술 개발"
+    en: "Development of Deep Neural Network Technology for Radar-only Object Detection"
+  pi: { ko: "공승현 (KAIST)", en: "Seung-Hyun Kong (KAIST)" }
+  period: "2024.07 – 2025.08"
+  funder: { ko: "현대자동차", en: "Hyundai Motor Company" }
+- title:
+    ko: "실주행 4D 레이더 데이터셋 구축 및 전처리 기술 개발"
+    en: "Development of 4D Radar Dataset and Preprocessing Techniques"
+  pi: { ko: "공승현 (KAIST)", en: "Seung-Hyun Kong (KAIST)" }
+  period: "2024.03 – 2025.03"
+  funder: { ko: "현대자동차", en: "Hyundai Motor Company" }
+- title:
+    ko: "자율주행을 위한 인공지능 기반의 고급 인지 시스템 개발"
+    en: "Artificial Intelligence for Advanced Sensing in Autonomous Vehicles"
+  pi: { ko: "공승현 (KAIST)", en: "Seung-Hyun Kong (KAIST)" }
+  period: "2023.04 – 2025.12"
+  funder: { ko: "INRIA 공동연구", en: "Research Collaboration with INRIA" }
+- title:
+    ko: "자율주행을 위한 인공지능 기반의 4D 레이더 객체 인식 기술 개발"
+    en: "Development of AI-based 4D Radar Object Detection Technology for Autonomous Driving"
+  pi: { ko: "공승현 (KAIST)", en: "Seung-Hyun Kong (KAIST)" }
+  period: "2021.04 – 2022.12"
+  funder: { ko: "정보통신기획평가원 (IITP)", en: "Institute for Information & Communications Technology Planning & Evaluation (IITP)" }

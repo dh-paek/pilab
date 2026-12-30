@@ -1,0 +1,9 @@
+{%- assign x = include.x -%}
+<li class="project-item">
+  <h3>{% include t.html v=x.title %}</h3>
+  <p class="project-meta">
+    <span><b>{% include t.html ko="책임" en="PI" %}:</b> {% include t.html v=x.pi %}</span>
+    <span><b>{% include t.html ko="기간" en="Period" %}:</b> {{ x.period }}</span>
+    <span><b>{% include t.html ko="지원" en="Funding" %}:</b> {% include t.html v=x.funder %}</span>
+  </p>
+</li>
