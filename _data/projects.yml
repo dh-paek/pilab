@@ -2,6 +2,7 @@
 #  연구 과제 — Projects 페이지
 #  ongoing: 진행 중 / completed: 종료
 #  각 항목은 "책임 | 기간 | 지원" 형태로 표시됩니다.
+#  pi를 적으면 "책임: 이름", 대신 lead를 적으면 "주관: 기관"으로 표시됩니다.
 #  적힌 순서대로 표시되므로 최근 과제를 위에, 오래된 과제를 아래에 둡니다.
 #  과제가 끝나면 항목을 ongoing에서 completed로 옮기면 됩니다.
 # =====================================================================
@@ -36,24 +37,24 @@ completed:
 - title:
     ko: "레이더 단독 객체 인식 DNN 기술 개발"
     en: "Development of Deep Neural Network Technology for Radar-only Object Detection"
-  pi: { ko: "공승현 교수님 (KAIST)", en: "Prof. Seung-Hyun Kong (KAIST)" }
+  lead: "KAIST"
   period: "2024.07 – 2025.08"
   funder: { ko: "현대자동차", en: "Hyundai Motor Company" }
 - title:
     ko: "실주행 4D 레이더 데이터셋 구축 및 전처리 기술 개발"
     en: "Development of 4D Radar Dataset and Preprocessing Techniques"
-  pi: { ko: "공승현 교수님 (KAIST)", en: "Prof. Seung-Hyun Kong (KAIST)" }
+  lead: "KAIST"
   period: "2024.03 – 2025.03"
   funder: { ko: "현대자동차", en: "Hyundai Motor Company" }
 - title:
     ko: "자율주행을 위한 인공지능 기반의 고급 인지 시스템 개발"
     en: "Artificial Intelligence for Advanced Sensing in Autonomous Vehicles"
-  pi: { ko: "공승현 교수님 (KAIST)", en: "Prof. Seung-Hyun Kong (KAIST)" }
+  lead: "KAIST"
   period: "2023.04 – 2025.12"
   funder: { ko: "INRIA 공동연구", en: "Research Collaboration with INRIA" }
 - title:
     ko: "자율주행을 위한 인공지능 기반의 4D 레이더 객체 인식 기술 개발"
     en: "Development of AI-based 4D Radar Object Detection Technology for Autonomous Driving"
-  pi: { ko: "공승현 교수님 (KAIST)", en: "Prof. Seung-Hyun Kong (KAIST)" }
+  lead: "KAIST"
   period: "2021.04 – 2022.12"
   funder: { ko: "정보통신기획평가원 (IITP)", en: "Institute for Information & Communications Technology Planning & Evaluation (IITP)" }
